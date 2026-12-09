@@ -8,6 +8,6 @@ This repository contains my solutions for the **Problem Solving with TypeScript 
 
 As part of the assignment, I have written two technical blog posts covering important TypeScript concepts.
 
-- [Type Aliases vs. Interfaces in TypeScript: What's the Difference?](https://github.com/mdsiam0/B8-Assignment-1/blob/main/blog-type-vs-interface-in-typescript.md)
+- [Understanding any, unknown, and never in TypeScript's Type Hierarchy](<https://github.com/mdsiam0/B8-Assignment-1/blob/main/%5Bblog-any-unknown-and-never-in-typescript%5D.md>)
 
-- [Understanding any, unknown, and never in TypeScript's Type Hierarchy](https://github.com/mdsiam0/B8-Assignment-1/blob/main/blog-any-unknown-and-never-in-typescript.md)
+- [Type Aliases vs. Interfaces in TypeScript: What's the Difference?](<https://github.com/mdsiam0/B8-Assignment-1/blob/main/%5Bblog-type-vs-interface-in-typescript%5D.md>)
