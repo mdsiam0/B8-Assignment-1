@@ -4,7 +4,7 @@ function multiplyValue(value: number, multiplier?: number): number {
 }
 
 // Problem 02
-function processInput(input: string | number | boolean) {
+function processInput(input: string | number | boolean): string | number {
   if (typeof input === "string") {
     return input.trim().toLowerCase();
   } else if (typeof input === "number") {
