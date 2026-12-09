@@ -1,9 +1,11 @@
-// Problem 01
+
 function multiplyValue(value: number, multiplier?: number): number {
   return value * (multiplier ?? 2);
 }
 
-// Problem 02
+
+
+
 function processInput(input: string | number | boolean): string | number {
   if (typeof input === "string") {
     return input.trim().toLowerCase();
@@ -17,13 +19,16 @@ function processInput(input: string | number | boolean): string | number {
   }
 }
 
-// Problem 03
+
+
+
 function formatCoordinate(coord: readonly [number, number, string]): string {
   const [latitude, longitude, locationName] = coord;
   return `Location: ${locationName} (${latitude}, ${longitude})`;
 }
 
-// Problem 04
+
+
 function concatenateArrays<T>(...arrays: T[][]): T[] {
   const result: T[] = [];
   for (const arr of arrays) {
@@ -32,7 +37,9 @@ function concatenateArrays<T>(...arrays: T[][]): T[] {
   return result;
 }
 
-// Problem 05
+
+
+
 interface Course {
   title: string;
   students: number;
@@ -43,12 +50,16 @@ function getPopularCourses(courses: Course[], minStudents: number): Course[] {
   return courses.filter((course) => course.isPublished && course.students >= minStudents);
 }
 
-//Problem 06
+
+
+
 function pluckValues<T, K extends keyof T>(items: T[], key: K): T[K][] {
   return items.map((item) => item[key]);
 }
 
-//Problem 07
+
+
+
 class Employee {
   protected name: string;
   private baseSalary: number;
@@ -78,7 +89,9 @@ class Manager extends Employee {
   }
 }
 
-//problem 08
+
+
+
 async function validateAgeAsync(age: number): Promise<string> {
   if (age < 18) {
     throw new Error("Access Denied: Must be 18 or older");
